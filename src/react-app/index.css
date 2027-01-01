@@ -1,12 +1,3 @@
-@font-face { font-family: "Karla:Regular"; src: url("https://static.figma.com/font/Karla_wght__2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
-@font-face { font-family: "Karla:Bold"; src: url("https://static.figma.com/font/Karla_wght__2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
-@font-face { font-family: "Karla:ExtraBold"; src: url("https://static.figma.com/font/Karla_wght__2") format("woff2"); font-style: normal; font-weight: 800; font-display: swap; }
-@font-face { font-family: "Poppins:Light"; src: url("https://static.figma.com/font/Poppins-Light_6") format("woff2"); font-style: normal; font-weight: 300; font-display: swap; }
-@font-face { font-family: "Noto Sans Math:Regular"; src: url("https://static.figma.com/font/NotoSansMath-Regular_1") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
-@font-face { font-family: "Noto Sans Symbols2:Regular"; src: url("https://static.figma.com/font/NotoSansSymbols2-Regular_5") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
-@font-face { font-family: "Noto Sans Symbols:Bold"; src: url("https://static.figma.com/font/NotoSansSymbols-VF_2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
-@font-face { font-family: "Noto Sans:Bold"; src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
-
 :root {
   --ink: #252c2d;
   --navy: #1e2053;
@@ -15,9 +6,9 @@
   --mist: #f5f9fa;
   --line: #dee9ea;
   --dark: #071225;
-  --regular: "Karla:Regular", Arial, sans-serif;
-  --bold: "Karla:Bold", Arial, sans-serif;
-  --display: "Karla:ExtraBold", Arial, sans-serif;
+  --regular: "Karla Variable", Arial, sans-serif;
+  --bold: "Karla Variable", Arial, sans-serif;
+  --display: "Karla Variable", Arial, sans-serif;
   --gutter: 20px;
 }
 
@@ -42,7 +33,7 @@ section[tabindex], main[tabindex] { scroll-margin-top: 16px; }
 .brand { display: inline-flex; align-items: center; min-height: 44px; flex: none; }
 .brand img { object-fit: contain; }
 .primary-nav ul { display: flex; gap: clamp(13px, 2vw, 28px); }
-.primary-nav a { display: flex; align-items: center; min-height: 44px; color: var(--ink); font: 300 14px/24px "Poppins:Light", Arial, sans-serif; text-decoration: none; }
+.primary-nav a { display: flex; align-items: center; min-height: 44px; color: var(--ink); font: 300 14px/24px "Poppins", Arial, sans-serif; text-decoration: none; }
 .primary-nav a:hover, .site-footer a:not(.brand):hover { text-decoration: underline; text-underline-offset: 4px; }
 .menu-toggle { display: none; border: 0; background: transparent; border-radius: 5px; width: 44px; height: 44px; place-items: center; cursor: pointer; }
 .menu-toggle[aria-expanded="true"] { background: var(--line); }
@@ -84,7 +75,6 @@ section[tabindex], main[tabindex] { scroll-margin-top: 16px; }
 .article time { color: var(--teal); font: 700 14px/20px var(--bold); }
 .article a { display: inline-flex; align-items: center; gap: 5px; justify-self: start; min-height: 44px; margin-block: -10px; color: var(--navy); font: 700 16px/24px var(--bold); text-decoration: none; }
 .article a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.article a span { font-family: "Noto Sans:Bold", "Noto Sans Symbols:Bold", "Noto Sans Symbols2:Regular", "Noto Sans Math:Regular", sans-serif; }
 .stories { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .story { gap: 10px; padding: 24px; line-height: 25px; }
 .quote-mark { color: var(--teal); font: 800 36px/30px var(--display); }
