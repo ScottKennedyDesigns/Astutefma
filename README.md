@@ -1,90 +1,54 @@
-# React + Vite + Hono + Cloudflare Workers
+# Astute FMA
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cloudflare/templates/tree/main/vite-react-template)
+A straightforward, friendly website for **Astute FMA**, a UK-focused financial advice business.
 
-This template provides a minimal setup for building a React application with TypeScript and Vite, designed to run on Cloudflare Workers. It features hot module replacement, ESLint integration, and the flexibility of Workers deployments.
+The idea is simple: make it easier for individuals and families to understand how Astute FMA can help them plan for the future. The site introduces the business, explains its services, shares client stories, and gives visitors a clear way to get in touch — without burying everything in financial jargon.
 
-![React + TypeScript + Vite + Cloudflare Workers](https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/fc7b4b62-442b-4769-641b-ad4422d74300/public)
+## What’s on the site?
 
-<!-- dash-content-start -->
+- **About Astute FMA** – an introduction to the team’s approach to practical, personal financial advice.
+- **Services** – an overview of pension planning, inheritance tax planning, life insurance, travel insurance, family wealth guidance, and investment management.
+- **Client stories** – examples of the kinds of financial goals and planning conversations the business supports.
+- **Contact** – a simple way for visitors to start a conversation.
 
-🚀 Supercharge your web development with this powerful stack:
+## The tech behind it
 
-- [**React**](https://react.dev/) - A modern UI library for building interactive interfaces
-- [**Vite**](https://vite.dev/) - Lightning-fast build tooling and development server
-- [**Hono**](https://hono.dev/) - Ultralight, modern backend framework
-- [**Cloudflare Workers**](https://developers.cloudflare.com/workers/) - Edge computing platform for global deployment
+The site is built with:
 
-### ✨ Key Features
+- [React](https://react.dev/) and [TypeScript](https://www.typescriptlang.org/) for the interface
+- [Vite](https://vite.dev/) for local development and builds
+- [Hono](https://hono.dev/) running on [Cloudflare Workers](https://developers.cloudflare.com/workers/) for the app's edge runtime and deployment
 
-- 🔥 Hot Module Replacement (HMR) for rapid development
-- 📦 TypeScript support out of the box
-- 🛠️ ESLint configuration included
-- ⚡ Zero-config deployment to Cloudflare's global network
-- 🎯 API routes with Hono's elegant routing
-- 🔄 Full-stack development setup
-- 🔎 Built-in Observability to monitor your Worker
+## Running it locally
 
-Get started in minutes with local development or deploy directly via the Cloudflare dashboard. Perfect for building modern, performant web applications at the edge.
+You'll need a recent version of Node.js and npm.
 
-<!-- dash-content-end -->
-
-## Getting Started
-
-To start a new project with this template, run:
-
-```bash
-npm create cloudflare@latest -- --template=cloudflare/templates/vite-react-template
-```
-
-A live deployment of this template is available at:
-[https://react-vite-template.templates.workers.dev](https://react-vite-template.templates.workers.dev)
-
-## Development
-
-Install dependencies:
+Install the dependencies:
 
 ```bash
 npm install
 ```
 
-Start the development server with:
+Start the local development server:
 
 ```bash
 npm run dev
 ```
 
-Your application will be available at [http://localhost:5173](http://localhost:5173).
+Vite will print the local URL in your terminal (usually [http://localhost:5173](http://localhost:5173)).
 
-## Production
+## Useful commands
 
-Build your project for production:
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts the local development server |
+| `npm run build` | Builds the app for production |
+| `npm run preview` | Builds the app and previews the production output locally |
+| `npm run lint` | Runs ESLint |
+| `npm run check` | Runs the TypeScript/build checks and a Cloudflare deploy dry run |
+| `npm run deploy` | Deploys the app to Cloudflare Workers |
+| `npx wrangler tail` | Streams logs from the deployed Worker |
 
-```bash
-npm run build
-```
+## A note
 
-Preview your build locally:
-
-```bash
-npm run preview
-```
-
-Deploy your project to Cloudflare Workers:
-
-```bash
-npm run build && npm run deploy
-```
-
-Monitor your workers:
-
-```bash
-npx wrangler tail
-```
-
-## Additional Resources
-
-- [Cloudflare Workers Documentation](https://developers.cloudflare.com/workers/)
-- [Vite Documentation](https://vitejs.dev/guide/)
-- [React Documentation](https://reactjs.org/)
-- [Hono Documentation](https://hono.dev/)
+This repository contains the website implementation. The financial information and service descriptions on the site are there to introduce Astute FMA and its offering; visitors should speak with the business directly about their own circumstances.
