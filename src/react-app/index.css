@@ -40,7 +40,6 @@ section[tabindex], main[tabindex] { scroll-margin-top: 16px; }
 .button { display: inline-flex; width: 162px; max-width: 100%; min-height: 48px; justify-content: center; align-items: center; gap: 10px; border-radius: 5px; padding: 8px 12px; background: var(--navy); color: white; text-decoration: none; font: 700 16px/24px var(--bold); }
 .button:hover { background: #333776; }
 .button img { flex: none; }
-.centered { justify-self: center; }
 
 .hero { padding-block: 100px; }
 .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(30px, 5vw, 64px); align-items: center; }
@@ -68,13 +67,6 @@ section[tabindex], main[tabindex] { scroll-margin-top: 16px; }
 .service { justify-items: start; gap: 10px; padding: 20px; line-height: 24px; }
 .service h3 { font-size: 20px; line-height: 24px; }
 .service img { object-fit: contain; }
-.article { overflow: clip; }
-.article-image { width: 100%; height: 235px; object-fit: cover; }
-.article-copy { display: grid; gap: 10px; padding: 20px; line-height: 24px; }
-.article-copy h3 { line-height: 25px; }
-.article time { color: var(--teal); font: 700 14px/20px var(--bold); }
-.article a { display: inline-flex; align-items: center; gap: 5px; justify-self: start; min-height: 44px; margin-block: -10px; color: var(--navy); font: 700 16px/24px var(--bold); text-decoration: none; }
-.article a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .stories { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .story { gap: 10px; padding: 24px; line-height: 25px; }
 .quote-mark { color: var(--teal); font: 800 36px/30px var(--display); }
@@ -128,7 +120,6 @@ section[tabindex], main[tabindex] { scroll-margin-top: 16px; }
   .service-grid { gap: 14px; }
   .service:nth-child(4) { margin-top: 16px; }
   .stories { gap: 16px; }
-  .article-image { height: 210px; }
   .contact { gap: 0; }
   .contact-image { height: auto; aspect-ratio: 335 / 289; }
   .site-footer { padding-block: 44px; }

@@ -15,7 +15,6 @@ export function Footer() {
               <li><a href="#who_we_are">Who We Are</a></li>
               <li><a href="#services">Services</a></li>
               <li><a href="#client_stories">Client Stories</a></li>
-              <li><a href="#astute-angle">Astute Angle</a></li>
               <li><a href="#get_in_touch">Get in Touch</a></li>
             </ul>
           </nav>
